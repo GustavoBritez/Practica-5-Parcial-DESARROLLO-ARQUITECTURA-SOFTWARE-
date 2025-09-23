@@ -1,0 +1,7 @@
+SELECT TOP (1000) [CODIGO]
+      ,[NOMBRE]
+      ,[FECHA_INGRESO]
+      ,[FECHA_SALIDA]
+      ,[CANTIDAD]
+      ,[PRECIO_UNITARIO]
+  FROM [LOPO].[dbo].[ALMACEN]
